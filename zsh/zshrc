@@ -209,11 +209,18 @@ alias zmv='noglob zmv -W'
 autoload zargs
 
 # for ssh-agent
+# use a stable socket path only on ssh logins, so that tmux panes keep working after reattaching.
+# locally, launchd (or herdr inside its panes) already provides a stable socket.
 ssh_auth_sock="$HOME/.ssh/ssh_auth_sock"
-if [ -n "$SSH_AUTH_SOCK" ] && [ "$SSH_AUTH_SOCK" != "$ssh_auth_sock" ]; then
-  echo "old SSH_AUTH_SOCK is $SSH_AUTH_SOCK"
-  echo "new SSH_AUTH_SOCK is $ssh_auth_sock"
-  ln -sf $SSH_AUTH_SOCK $ssh_auth_sock && SSH_AUTH_SOCK=$ssh_auth_sock
+if [ -n "$SSH_CONNECTION" ] && [ -z "$HERDR_PANE_ID" ] && [ -n "$SSH_AUTH_SOCK" ] && [ "$SSH_AUTH_SOCK" != "$ssh_auth_sock" ]; then
+  # link to the resolved socket to avoid symlink loops
+  real_ssh_auth_sock="${SSH_AUTH_SOCK:A}"
+  if [ -S "$real_ssh_auth_sock" ] && [ "$real_ssh_auth_sock" != "$ssh_auth_sock" ]; then
+    echo "old SSH_AUTH_SOCK is $SSH_AUTH_SOCK"
+    echo "new SSH_AUTH_SOCK is $ssh_auth_sock"
+    ln -sfn $real_ssh_auth_sock $ssh_auth_sock && SSH_AUTH_SOCK=$ssh_auth_sock
+  fi
+  unset real_ssh_auth_sock
 fi
 # }}}
 
