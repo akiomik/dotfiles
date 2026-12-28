@@ -11,6 +11,7 @@ path=( \
   $BREW_PREFIX/sbin(N-/) \
   $BREW_PREFIX/opt/postgresql@15/bin(N-/) \
   $BREW_PREFIX/opt/llvm/bin(N-/) \
+  $BREW_PREFIX/opt/rustup/bin(N-/) \
   /Applications/Keybase.app/Contents/SharedSupport/bin(N-/) \
   $path \
 )
