@@ -18,8 +18,8 @@ se fdm=marker
 se nowrap
 se bsk=/tmp/*,/private/tmp/*
 se clipboard=unnamed
-se ml
-se mls=5
+se noml
+se mls=0
 se mouse=a
 " se ambiwidth=double " hyper上ではsingleのままのほうが問題が少ない
 
