@@ -1,7 +1,7 @@
 [user]
   email = akiomik@gmail.com
   name = "Akiomi Kamakura"
-  signingkey = 8665B75A81AE2C6B
+	signingkey = 7803155EB5BC40ED
 [include]
   path = ~/.config/git/config.local
 [color]
