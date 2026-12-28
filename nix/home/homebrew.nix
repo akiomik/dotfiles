@@ -113,7 +113,6 @@
     # Network Tools
     "curl"
     "iperf3"
-    "openssh"
     "websocat"
     "wget"
 
