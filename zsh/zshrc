@@ -56,7 +56,7 @@ export LESS_TERMCAP_ue=$'\e[0m'      # underline end
 # java & scala
 export JAVA_OPTS="$JAVA_OPTS -Dfile.encoding=UTF-8"
 export SBT_OPTS="$SBT_OPTS -Dfile.encoding=UTF-8"
-export SBT_OPTS="$SBT_OPTS -Xms1024m -Xmx1024m -XX:+CMSClassUnloadingEnabled"
+export SBT_OPTS="$SBT_OPTS -Xms1024m -Xmx1024m"
 
 # haskell
 if which stack > /dev/null; then
