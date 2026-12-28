@@ -37,10 +37,12 @@
   upstream = remote add upstream
   lg = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --date=relative
   lga = log --graph --all --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --date=relative
-  ld-merged = !git branch --merged | grep -v \\* | grep -v master | grep -v develop | xargs -I % git branch -d %
   ignore = !gibo
   browse = !hub browse -- tree/$(git rev-parse --abbrev-ref HEAD)
   issue = !hub browse -- issues/$(git rev-parse --abbrev-ref HEAD | cut -d '-' -f 2)
+  delete-merged = !git branch --delete-merged 'origin/*'
+	merged-branches = "!f() { git fetch --prune -q 2>/dev/null; tmp=$(mktemp); gh pr list --state merged --limit 1000 --json headRefName --jq \".[].headRefName\" | sort -u > \"$tmp\"; git branch --format=\"%(refname:short)\" | sort -u | grep -Fxf \"$tmp\"; rm -f \"$tmp\"; }; f"
+	delete-squashed = "!f() { branches=$(git merged-branches); if [ -z \"$branches\" ]; then echo \"No merged branches found.\"; exit 0; fi; echo \"The following branches will be deleted:\"; echo \"$branches\"; printf \"Delete these branches? [y/N] \"; read ans; if [ \"$ans\" = \"y\" ] || [ \"$ans\" = \"Y\" ]; then echo \"$branches\" | xargs git branch -D; else echo \"Aborted.\"; fi; }; f"
 [core]
   editor = nvim
   quotepath = false
