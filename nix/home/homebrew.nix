@@ -4,10 +4,12 @@
   enable = true;
 
   taps = [
-    "akiomik/dev"             # safe-chain
-    "homebrew/test-bot"       # brew test-bot
-    "kayac/tap"               # ecspresso
-    "atlassian/homebrew-acli" # acli
+    "akiomik/dev"                     # safe-chain
+    "homebrew/test-bot"               # brew test-bot
+    "kayac/tap"                       # ecspresso
+    "atlassian/homebrew-acli"         # acli
+    "messense/macos-cross-toolchains" # aarch64-unknown-linux-gnu
+    "probe-rs/probe-rs"               # probe-rs
   ];
 
   brews = [
@@ -39,6 +41,7 @@
     "yarn"
 
     # Build Tool
+    "aarch64-unknown-linux-gnu" # bela
     "just"
     "llvm" # incl. clang-format and clang-tidy
     "make"
@@ -101,6 +104,7 @@
     "gnupg"
     "jq"
     "peco"
+    "probe-rs"
     "ripgrep"
     "sd"
     "tokei"
@@ -108,6 +112,8 @@
 
     # Network Tools
     "curl"
+    "iperf3"
+    "openssh"
     "websocat"
     "wget"
 
@@ -126,6 +132,7 @@
 
     # Security
     "age"
+    "govulncheck"
     "safe-chain"
     "trivy"
 
@@ -180,6 +187,7 @@
     "affinity-designer"
     "affinity-publisher"
     "figma"
+    "kicad"
 
     # 🚲Health & Fitness
 
@@ -219,9 +227,9 @@
     "chatgpt"
     "claude"
     "claude-code"
+    "claude-duet"
     "cloudflare-warp"
     "codex"
-    "codex-app"
     "deepl"
     "dropbox"
     "firefox"
