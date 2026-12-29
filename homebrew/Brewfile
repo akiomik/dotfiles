@@ -39,6 +39,7 @@ brew "just"
 brew "llvm" # incl. clang-format and clang-tidy
 brew "meson"
 brew "ninja"
+brew "qt@5" # for bsnes+
 brew "rgbds" # disasm for DMG(GB)
 brew "sccache"
 brew "wasm-pack"
