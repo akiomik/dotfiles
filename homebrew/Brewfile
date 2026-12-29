@@ -37,7 +37,6 @@ brew "yarn"
 brew "aarch64-unknown-linux-gnu" # bela
 brew "just"
 brew "llvm" # incl. clang-format and clang-tidy
-brew "make"
 brew "meson"
 brew "ninja"
 brew "rgbds" # disasm for DMG(GB)
@@ -95,6 +94,7 @@ brew "imagemagick"
 brew "coreutils"
 brew "fdupes"
 brew "gnu-sed"
+brew "gnu-tar"
 brew "gnupg"
 brew "grep"
 brew "jq"
@@ -110,6 +110,7 @@ brew "tree"
 # Network Tools
 brew "curl"
 brew "iperf3"
+brew "tor"
 brew "websocat"
 brew "wget"
 
@@ -144,6 +145,7 @@ brew "rtk"
 
 # 💼Business
 cask "adobe-acrobat-reader"
+cask "microsoft-office"
 cask "zoom"
 
 # 🛠️Developer Tools
@@ -183,6 +185,7 @@ cask "steam"
 # cask "affinity-designer" # disabled: discontinued
 # cask "affinity-publisher" # disabled: discontinued
 cask "figma"
+cask "font-ocr"
 cask "kicad"
 
 # 🚲Health & Fitness
@@ -196,6 +199,7 @@ cask "kicad"
 # 🩺Medical
 
 # 🎵Music
+cask "ableton-live-lite"
 cask "arturia-software-center"
 cask "audacity"
 cask "blackhole-2ch"
@@ -204,9 +208,11 @@ cask "elektron-overbridge"
 cask "ik-product-manager"
 cask "ilok-license-manager"
 cask "izotope-product-portal"
+cask "kilohearts-installer"
 cask "musescore"
 cask "native-access"
 cask "sysex-librarian"
+cask "ua-connect"
 
 # 🧭Navigation
 
