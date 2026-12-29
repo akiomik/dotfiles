@@ -2,82 +2,57 @@ dotfiles
 ========
 
 ## Abstract
-my dotfiles for develop environment powered by [rcm](https://github.com/thoughtbot/rcm) and [brewdler](https://github.com/Homebrew/homebrew-brewdler).
 
-## How to use
+My dotfiles for the development environment on macOS, powered by [mise](https://mise.jdx.dev/) and [Homebrew](https://brew.sh/).
 
-### dotfiles
+## Setup
 
-1. clone this repository.
-
-  ```sh
-git clone git@github.com:akiomik/dotfiles.git ~/.dotfiles
-  ```
-
-2. install [rcm](https://github.com/thoughtbot/rcm).
-
-  ```sh
-brew tap thoughtbot/formulae
-brew install rcm
-  ```
-
-3. create symlinks.
-
-  ```sh
-env RCRC=$HOME/.dotfiles/rcrc rcup
-  ```
-
-### Brewfile
-
-1. install [brewdler](https://github.com/Homebrew/homebrew-brewdler).
-
-  ```sh
-gem install brewdler
-  ```
-
-2. generate `Brewfile`.
-
-  ```sh
-cd ~/.dotfiles
-homebrew/brew2brewfile.sh
-  ```
-
-3. install homebrew packages.
-
-  ```sh
-brewdle install
-  ```
-
-## Setup via Nix
-
-1. Clone this repository:
+1. Install [Homebrew](https://brew.sh/), and clone this repository:
 
 ```bash
 git clone git@github.com:akiomik/dotfiles.git ~/.dotfiles
 ```
 
-2. Install `nix` via [nix-installer](https://github.com/DeterminateSystems/nix-installer):
+2. Install packages, including mise:
 
 ```bash
-curl --proto '=https' --tlsv1.2 -sSf -L https://install.determinate.systems/nix | \
-  sh -s -- install
+brew bundle install --file ~/.dotfiles/homebrew/Brewfile
 ```
 
-3. Because of conflicting `/etc/nix/nix.conf` with nix-darwin's, back-up it:
+3. Link the mise config, which declares all the other dotfiles:
 
 ```bash
-sudo mv /etc/nix/nix.conf /etc/nix/nix.conf.before-nix-darwin
+mkdir -p ~/.config/mise
+ln -s ~/.dotfiles/config/mise/config.toml ~/.config/mise/config.toml
 ```
 
-4. Apply nix-darwin (and install `darwin-rebuild`)
+4. Deploy dotfiles, and install tools:
 
 ```bash
-nix --extra-experimental-features "flakes nix-command" \
-  run nix-darwin -- switch --flake ~/.dotfiles
+mise dot apply
+mise install
 ```
 
-After run the above command, you can use `darwin-rebuild` instead of `nix run nix-darwin`:
+5. Install vim-plug and neovim plugins:
 
 ```bash
-darwin-rebuild switch --flake ~/.dotfiles
+mise run dotfiles:setup
 ```
+
+## Usage
+
+```bash
+mise dot status # show the state of dotfiles
+mise dot diff   # show what `mise dot apply` would change
+mise dot apply  # deploy dotfiles
+```
+
+To manage a new file, add it to this repository and declare it in `[dotfiles]` of [config/mise/config.toml](config/mise/config.toml).
+
+## Notes
+
+- `~/.config/gh/config.yml` and `~/.docker/config.json` are rewritten by the applications, so mise only adds missing keys to them.
+- Machine-specific zsh settings go to `~/.zsh/zshrc.local` (linked from `~/.zsh/.zshrc.local`), which is not managed here.
+- Agent skills are installed with `gh skill install`.
+- `bin/less-highlight` requires `highlight`, which is not in the Brewfile.
+- Packages commented out in the Brewfile with a reason are no longer available on Homebrew. Install them manually if needed.
