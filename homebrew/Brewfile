@@ -140,9 +140,6 @@ brew "opencode"
 brew "rtk"
 
 # Casks
-# 📕Books
-# cask "kindle" # not found
-
 # 💼Business
 cask "adobe-acrobat-reader"
 cask "microsoft-office"
@@ -150,11 +147,9 @@ cask "zoom"
 
 # 🛠️Developer Tools
 cask "android-studio"
-# cask "chromedriver" # disabled: fails gatekeeper check
 cask "docker-desktop"
 cask "ghostty"
 cask "hex-fiend"
-# cask "intellij-idea-ce" # disabled: discontinued
 cask "kiro"
 cask "leapp"
 cask "ngrok"
@@ -164,16 +159,9 @@ cask "raspberry-pi-imager"
 cask "session-manager-plugin" # for leapp
 cask "utm"
 cask "visual-studio-code"
-# cask "vmware-fusion" # not found
-
-# 🎓Education
-
-# 🍿Entertainment
 
 # 💳Finance
 cask "tradingview"
-
-# 🍽️Food & Drink
 
 # 🎮Games
 cask "curseforge"
@@ -182,21 +170,10 @@ cask "sameboy"
 cask "steam"
 
 # 🎨Graphics & Design
-# cask "affinity-designer" # disabled: discontinued
-# cask "affinity-publisher" # disabled: discontinued
+cask "affinity"
 cask "figma"
 cask "font-ocr"
 cask "kicad"
-
-# 🚲Health & Fitness
-
-# 🎈Kids
-
-# 🛋️Lifestyle
-
-# 📰Magazines & Newspapers
-
-# 🩺Medical
 
 # 🎵Music
 cask "ableton-live-lite"
@@ -204,7 +181,6 @@ cask "arturia-software-center"
 cask "audacity"
 cask "blackhole-2ch"
 cask "elektron-overbridge"
-# cask "elektron-transfer" # not found
 cask "ik-product-manager"
 cask "ilok-license-manager"
 cask "izotope-product-portal"
@@ -214,13 +190,7 @@ cask "native-access"
 cask "sysex-librarian"
 cask "ua-connect"
 
-# 🧭Navigation
-
-# 🆕News
-
 # 📷Photo & Video
-# cask "affinity-photo" # disabled: discontinued
-# cask "blu-ray-player" # disabled: no longer available
 cask "fujifilm-x-raw-studio"
 cask "obs"
 
@@ -241,41 +211,34 @@ cask "raycast"
 cask "synologyassistant"
 cask "tor-browser"
 
-# 👀Reference
-
-# 🧩Safari Extensions
-
-# 🛍️Shopping
-
 # 💬Social Networking
 cask "discord"
 cask "keybase"
 
-# ⚽️Sports
-
 # 🧮Utility
 cask "appcleaner"
-# cask "hhkb-keymap-tool" # not found
+cask "hhkb"
 cask "the-unarchiver"
 
-# 🌤️Weather
-
-# TODO: Add the followings
-# cask "bsnes+"
-# cask "uvi-portal"
-# cask "toast-20-titanium"
-# cask "blackmagic-media-express"
-# cask "beringer-vintage"
-# cask "adsr-sample-manager"
+# Install manually (no cask available)
+# - ADSR Sample Manager
+# - Blackmagic Media Express
+# - Blu-ray Player
+# - bsnes+
+# - Elektron Transfer
+# - Toast 20 Titanium
+# - UVI Portal
+# - Vintage (Behringer)
+# - VMware Fusion
 
 # Mac App Store
 mas "ADGUARD_FOR_SAFARI", id: 1440147259
 mas "AMPHETAMINE", id: 937984704
 mas "BITWARDEN", id: 1352778147
 mas "GARAGEBAND", id: 682658836
-# mas "HAYAEMON", id: 717639970
 mas "IMOVIE", id: 408981434
 mas "KEYNOTE", id: 409183694
+mas "KINDLE", id: 302584613
 mas "LADIOCAST", id: 411213048
 mas "LINE", id: 539883307
 mas "LOGIC_PRO", id: 634148309
