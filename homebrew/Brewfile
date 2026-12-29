@@ -140,6 +140,8 @@ brew "opencode"
 brew "rtk"
 
 # Casks
+# 📕Books
+
 # 💼Business
 cask "adobe-acrobat-reader"
 cask "microsoft-office"
@@ -160,8 +162,14 @@ cask "session-manager-plugin" # for leapp
 cask "utm"
 cask "visual-studio-code"
 
+# 🎓Education
+
+# 🍿Entertainment
+
 # 💳Finance
 cask "tradingview"
+
+# 🍽️Food & Drink
 
 # 🎮Games
 cask "curseforge"
@@ -174,6 +182,16 @@ cask "affinity"
 cask "figma"
 cask "font-ocr"
 cask "kicad"
+
+# 🚲Health & Fitness
+
+# 🎈Kids
+
+# 🛋️Lifestyle
+
+# 📰Magazines & Newspapers
+
+# 🩺Medical
 
 # 🎵Music
 cask "ableton-live-lite"
@@ -189,6 +207,10 @@ cask "musescore"
 cask "native-access"
 cask "sysex-librarian"
 cask "ua-connect"
+
+# 🧭Navigation
+
+# 🆕News
 
 # 📷Photo & Video
 cask "fujifilm-x-raw-studio"
@@ -211,14 +233,24 @@ cask "raycast"
 cask "synologyassistant"
 cask "tor-browser"
 
+# 👀Reference
+
+# 🧩Safari Extensions
+
+# 🛍️Shopping
+
 # 💬Social Networking
 cask "discord"
 cask "keybase"
+
+# ⚽️Sports
 
 # 🧮Utility
 cask "appcleaner"
 cask "hhkb"
 cask "the-unarchiver"
+
+# 🌤️Weather
 
 # Install manually (no cask available)
 # - ADSR Sample Manager
