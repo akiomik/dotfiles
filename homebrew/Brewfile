@@ -51,7 +51,6 @@ brew "ruff"
 brew "shfmt"
 brew "staticcheck"
 brew "taplo"
-brew "tflint"
 brew "ty"
 brew "typos-cli"
 
@@ -66,7 +65,6 @@ brew "git-lfs"
 
 # AWS
 brew "awscli"
-brew "copilot"
 brew "ecspresso"
 
 # SaaS

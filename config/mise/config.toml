@@ -4,6 +4,7 @@ go = "1.27"
 node = "26"
 python = "3.15"
 sbt = "1.9.0"
+tflint = "0.66"
 
 # NOTE: run `mise dot status` to check and `mise dot apply` to deploy
 [dotfiles]
