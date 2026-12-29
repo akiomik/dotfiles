@@ -1,3 +1,11 @@
 {
-  "elixir.pathToElixirLS": "elixir-ls"
+  "elixir.pathToElixirLS": "elixir-ls",
+  "languageserver": {
+    "nix": {
+      "command": "nil",
+      "filetypes": ["nix"],
+      "rootPatterns":  ["flake.nix"]
+    }
+  },
+  "solargraph.shell": "/bin/zsh"
 }
