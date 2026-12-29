@@ -52,25 +52,3 @@ sbt = "1.9.0"
 # these files are rewritten by the applications, so only add missing keys
 "~/.config/gh/config.yml/defaults" = { source = "~/.dotfiles/config/gh/config.yml", merge = "missing", permissions = "0600" }
 "~/.docker/config.json/defaults" = { source = "~/.dotfiles/docker/config.json", merge = "missing", permissions = "0600" }
-
-[tasks."dotfiles:setup"]
-description = "Install vim-plug and neovim plugins"
-run = '''
-#!/usr/bin/env bash
-set -euo pipefail
-
-plug="$HOME/.config/nvim/autoload/plug.vim"
-if [ ! -e "$plug" ]; then
-  # vim-plug 0.14.0
-  url="https://raw.githubusercontent.com/junegunn/vim-plug/d80f495fabff8446972b8695ba251ca636a047b0/plug.vim"
-  sha256="20b4c895f98d13848204698068c4dd031730d4e7c9c4b630d6273b9b9afcdcdb"
-  tmp="$(mktemp)"
-  trap 'rm -f "$tmp"' EXIT
-  curl -fsSL "$url" -o "$tmp"
-  echo "$sha256  $tmp" | shasum -a 256 -c -
-  mkdir -p "$(dirname "$plug")"
-  install -m 0644 "$tmp" "$plug"
-fi
-
-nvim --headless +'PlugInstall --sync' +qall
-'''
