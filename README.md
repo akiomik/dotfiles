@@ -41,6 +41,11 @@ curl -fLo ~/.config/nvim/autoload/plug.vim --create-dirs https://raw.githubuserc
 nvim --headless +'PlugInstall --sync' +qall
 ```
 
+6. Install the apps which Homebrew cannot install:
+
+- [Power Protect for Amphetamine 5.x](https://x74353.github.io/Amphetamine-Power-Protect/), which keeps a MacBook awake with the lid closed. Amphetamine 6 needs [another version](https://github.com/x74353/Amphetamine#powerprotect-for-amphetamine-6-).
+- The apps listed in "Install manually" of the [Brewfile](homebrew/Brewfile), if needed.
+
 ## Usage
 
 ```bash
@@ -57,4 +62,3 @@ To manage a new file, add it to this repository and declare it in `[dotfiles]` o
 - Machine-specific zsh settings go to `~/.zsh/zshrc.local` (linked from `~/.zsh/.zshrc.local`), which is not managed here.
 - Agent skills are declared in `[skills]` of the mise config. To update one, change its `ref` to the same version as the gh extension, then run `mise install` and `mise skills sync --global`.
 - `bin/less-highlight` requires `highlight`, which is not in the Brewfile.
-- Packages commented out in the Brewfile with a reason are no longer available on Homebrew. Install them manually if needed.
