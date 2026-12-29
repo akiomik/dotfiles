@@ -64,7 +64,6 @@ brew "git-lfs"
 
 # AWS
 brew "awscli"
-brew "copilot"
 brew "ecspresso"
 
 # SaaS
