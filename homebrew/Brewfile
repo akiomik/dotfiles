@@ -26,7 +26,6 @@ brew "rustup"
 # Language server
 brew "elixir-ls"
 brew "ruby-lsp"
-brew "solargraph"
 
 # Package Manager
 brew "cocoapods"
