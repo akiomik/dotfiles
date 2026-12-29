@@ -61,7 +61,7 @@ skills.builtin = false
 # NOTE: keep in sync with the versions of gh extensions
 [skills.gh-actions-lock]
 source = "github:github/gh-actions-lock"
-ref = "759f9c2d44e8599fa5b29224e5a30c58b3555211" # v0.4.0
+ref = "d68b1a345a0aa02cf870cd0e0d78418d492d280d" # v0.5.1
 
 [skills.gh-pr-artifact]
 source = "github:github/gh-pr-artifact"
