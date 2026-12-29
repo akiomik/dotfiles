@@ -36,7 +36,8 @@ mise install
 5. Install vim-plug and neovim plugins:
 
 ```bash
-mise run dotfiles:setup
+curl -fLo ~/.config/nvim/autoload/plug.vim --create-dirs https://raw.githubusercontent.com/junegunn/vim-plug/d80f495fabff8446972b8695ba251ca636a047b0/plug.vim # 0.14.0
+nvim --headless +'PlugInstall --sync' +qall
 ```
 
 ## Usage
