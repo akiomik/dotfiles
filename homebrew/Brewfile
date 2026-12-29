@@ -72,7 +72,6 @@ brew "acli"
 
 # Container
 brew "colima"
-brew "container"
 brew "docker"
 brew "docker-compose"
 
