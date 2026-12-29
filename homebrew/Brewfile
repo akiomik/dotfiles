@@ -1,132 +1,280 @@
-tap 'brewsci/science'
-tap 'homebrew/boneyard'
-tap 'homebrew/cask'
-tap 'homebrew/cask-drivers'
-tap 'homebrew/cask-fonts'
-tap 'homebrew/core'
-tap 'homebrew/services'
-tap 'motemen/ghq'
-tap 'neovim/neovim'
-tap 'thoughtbot/formulae'
-tap 'totakke/openni'
-tap 'waltarix/customs'
-brew 'ack'
-brew 'ammonite-repl'
-brew 'automake'
-brew 'binutils'
-brew 'cloc'
-brew 'cloog'
-brew 'cmake'
-brew 'coreutils'
-brew 'dialog'
-brew 'eigen'
-brew 'expect'
-brew 'faac'
-brew 'fdupes'
-brew 'ffmpeg'
-brew 'findutils'
-brew 'flac'
-brew 'flex'
-brew 'gawk'
-brew 'gcc'
-brew 'gdk-pixbuf'
-brew 'ghq'
-brew 'gibo'
-brew 'git'
-brew 'glide'
-brew 'glog'
-brew 'gnu-getopt'
-brew 'gnu-sed'
-brew 'gnupg'
-brew 'gperftools'
-brew 'graphicsmagick'
-brew 'haskell-stack'
-brew 'highlight'
-brew 'htop'
-brew 'hub'
-brew 'jbig2dec'
-brew 'jq'
-brew 'leptonica'
-brew 'less'
-brew 'libao'
-brew 'libiconv'
-brew 'libsodium'
-brew 'libssh2'
-brew 'libusb-compat'
-brew 'libvo-aacenc'
-brew 'lmdb'
-brew 'lv'
-brew 'lz4'
-brew 'mecab-ipadic'
-brew 'mysql'
-brew 'neovim'
-brew 'nginx'
-brew 'nkf'
-brew 'nodebrew'
-brew 'openexr'
-brew 'parallel'
-brew 'peco'
-brew 'pipenv'
-brew 'protobuf'
-brew 'pth'
-brew 'q'
-brew 'rbenv'
-brew 'thoughtbot/formulae/rcm'
-brew 'reattach-to-user-namespace'
-brew 'ruby'
-brew 'sbt'
-brew 'scala'
-brew 'scons'
-brew 'source-highlight'
-brew 'speex'
-brew 'swig'
-brew 'szip'
-brew 'tcl-tk'
-brew 'tmux'
-brew 'tor'
-brew 'tree'
-brew 'ttygif'
-brew 'unar'
-brew 'wget'
-brew 'wxmac'
-brew 'yarn'
-brew 'yasm'
-brew 'zlib'
-brew 'zplug'
-brew 'zsh'
-brew 'zsh-completions'
-brew 'zsh-syntax-highlighting'
-cask '0xed'
-cask 'appcleaner'
-cask 'bettertouchtool'
-cask 'charles'
-cask 'chromedriver'
-cask 'cyberduck'
-cask 'discord'
-cask 'dropbox'
-cask 'evernote'
-cask 'font-fira-code'
-cask 'font-inconsolata'
-cask 'font-noto-sans-cjk-jp'
-cask 'font-source-code-pro'
-cask 'font-source-han-code-jp'
-cask 'garmin-basecamp'
-cask 'garmin-express'
-cask 'hyper'
-cask 'iterm2'
-cask 'java'
-cask 'karabiner-elements'
-cask 'keepingyouawake'
-cask 'malwarebytes'
-cask 'miniconda'
-cask 'musescore'
-cask 'onyx'
-cask 'skype'
-cask 'steam'
-cask 'the-unarchiver'
-cask 'torbrowser'
-cask 'transmit'
-cask 'vagrant'
-cask 'virtualbox'
-cask 'visual-studio-code'
-cask 'xld'
+# Taps
+tap "akiomik/dev" # safe-chain
+tap "homebrew/test-bot" # brew test-bot
+tap "kayac/tap" # ecspresso
+tap "atlassian/acli" # acli
+tap "messense/macos-cross-toolchains" # aarch64-unknown-linux-gnu
+tap "probe-rs/probe-rs" # probe-rs
+
+# Formulae
+# File Format
+brew "brotli"
+brew "snappy"
+brew "webp"
+brew "zstd"
+
+# Editor
+brew "emacs" # for agda
+brew "neovim"
+
+# Language
+brew "agda"
+brew "mise"
+brew "odin"
+brew "rustup"
+
+# Language server
+brew "elixir-ls"
+brew "ruby-lsp"
+brew "solargraph"
+
+# Package Manager
+brew "cocoapods"
+brew "mas"
+brew "uv"
+brew "yarn"
+
+# Build Tool
+brew "aarch64-unknown-linux-gnu" # bela
+brew "just"
+brew "llvm" # incl. clang-format and clang-tidy
+brew "make"
+brew "meson"
+brew "ninja"
+brew "rgbds" # disasm for DMG(GB)
+brew "sccache"
+brew "wasm-pack"
+
+# Linter & Formatter
+brew "actionlint"
+brew "biome"
+brew "ruff"
+brew "shfmt"
+brew "staticcheck"
+brew "tflint"
+brew "typos-cli"
+
+# Git
+brew "gh"
+brew "ghq"
+brew "gibo"
+brew "git"
+brew "git-delta"
+brew "git-lfs"
+
+# AWS
+brew "awscli"
+brew "copilot"
+brew "ecspresso"
+
+# SaaS
+brew "acli"
+
+# Container
+brew "colima"
+brew "container"
+brew "docker"
+brew "docker-completion"
+brew "docker-compose"
+
+# Performance
+brew "htop"
+brew "hyperfine"
+brew "k6"
+brew "samply"
+
+# Audio & Video
+brew "ffmpeg"
+brew "flac"
+brew "yt-dlp"
+
+# Image
+brew "imagemagick"
+
+# Utility
+brew "coreutils"
+brew "fdupes"
+brew "gnu-sed"
+brew "gnupg"
+brew "jq"
+brew "peco"
+brew "probe-rs"
+brew "ripgrep"
+brew "sd"
+brew "tokei"
+brew "tree"
+
+# Network Tools
+brew "curl"
+brew "iperf3"
+brew "websocat"
+brew "wget"
+
+# Terminal
+brew "tmux"
+brew "tpm"
+
+# Database
+brew "postgresql@15"
+brew "redis"
+
+# Shell
+brew "starship"
+brew "zplug"
+brew "zsh-syntax-highlighting"
+
+# Security
+brew "age"
+brew "govulncheck"
+brew "safe-chain"
+brew "trivy"
+
+# AI
+brew "ollama"
+brew "opencode"
+brew "rtk"
+
+# Casks
+# 📕Books
+# cask "kindle" # not found
+
+# 💼Business
+cask "adobe-acrobat-reader"
+cask "slack"
+cask "zoom"
+
+# 🛠️Developer Tools
+cask "android-studio"
+# cask "chromedriver" # disabled: fails gatekeeper check
+cask "docker-desktop"
+cask "ghostty"
+cask "hex-fiend"
+# cask "intellij-idea-ce" # disabled: discontinued
+cask "kiro"
+cask "leapp"
+cask "ngrok"
+cask "proxyman"
+cask "rapidapi"
+cask "raspberry-pi-imager"
+cask "session-manager-plugin" # for leapp
+cask "utm"
+cask "visual-studio-code"
+# cask "vmware-fusion" # not found
+
+# 🎓Education
+
+# 🍿Entertainment
+
+# 💳Finance
+cask "tradingview"
+
+# 🍽️Food & Drink
+
+# 🎮Games
+cask "curseforge"
+cask "minecraft"
+cask "sameboy"
+cask "steam"
+
+# 🎨Graphics & Design
+# cask "affinity-designer" # disabled: discontinued
+# cask "affinity-publisher" # disabled: discontinued
+cask "figma"
+cask "kicad"
+
+# 🚲Health & Fitness
+
+# 🎈Kids
+
+# 🛋️Lifestyle
+
+# 📰Magazines & Newspapers
+
+# 🩺Medical
+
+# 🎵Music
+cask "arturia-software-center"
+cask "audacity"
+cask "blackhole-2ch"
+cask "elektron-overbridge"
+# cask "elektron-transfer" # not found
+cask "ik-product-manager"
+cask "ilok-license-manager"
+cask "izotope-product-portal"
+cask "musescore"
+cask "native-access"
+cask "sysex-librarian"
+
+# 🧭Navigation
+
+# 🆕News
+
+# 📷Photo & Video
+# cask "affinity-photo" # disabled: discontinued
+# cask "blu-ray-player" # disabled: no longer available
+cask "fujifilm-x-raw-studio"
+cask "obs"
+
+# 🚀Productivity
+cask "bitwarden"
+cask "chatgpt"
+cask "claude"
+cask "claude-code"
+cask "claude-duet"
+cask "cloudflare-warp"
+cask "codex"
+cask "deepl"
+cask "dropbox"
+cask "firefox"
+cask "google-chrome"
+cask "malwarebytes"
+cask "notion"
+cask "raycast"
+cask "rectangle"
+cask "rustdesk"
+cask "synologyassistant"
+cask "tor-browser"
+
+# 👀Reference
+
+# 🧩Safari Extensions
+
+# 🛍️Shopping
+
+# 💬Social Networking
+cask "discord"
+cask "keybase"
+
+# ⚽️Sports
+
+# 🧮Utility
+cask "appcleaner"
+# cask "hhkb-keymap-tool" # not found
+cask "the-unarchiver"
+
+# 🌤️Weather
+
+# TODO: Add the followings
+# cask "bsnes+"
+# cask "uvi-portal"
+# cask "toast-20-titanium"
+# cask "blackmagic-media-express"
+# cask "beringer-vintage"
+# cask "adsr-sample-manager"
+
+# Mac App Store
+mas "ADGUARD_FOR_SAFARI", id: 1440147259
+mas "AMPHETAMINE", id: 937984704
+mas "BITWARDEN", id: 1352778147
+mas "GARAGEBAND", id: 682658836
+# mas "HAYAEMON", id: 717639970
+mas "IMOVIE", id: 408981434
+mas "KEYNOTE", id: 409183694
+mas "LADIOCAST", id: 411213048
+mas "LINE", id: 539883307
+mas "NOSTORE", id: 1666553677
+mas "NUMBERS", id: 409203825
+mas "PAGES", id: 409201541
+mas "SAVE_TO_RAINDROP", id: 1549370672
+mas "SLACK", id: 803453959
+mas "TAILSCALE", id: 1475387142
