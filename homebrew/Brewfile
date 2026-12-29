@@ -37,6 +37,7 @@ brew "yarn"
 brew "aarch64-unknown-linux-gnu" # bela
 brew "just"
 brew "llvm" # incl. clang-format and clang-tidy
+brew "make"
 brew "meson"
 brew "ninja"
 brew "rgbds" # disasm for DMG(GB)
