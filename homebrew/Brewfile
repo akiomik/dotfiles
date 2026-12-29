@@ -1,6 +1,4 @@
 # Taps
-tap "akiomik/dev" # safe-chain
-tap "homebrew/test-bot" # brew test-bot
 tap "kayac/tap" # ecspresso
 tap "atlassian/acli" # acli
 tap "messense/macos-cross-toolchains" # aarch64-unknown-linux-gnu
