@@ -250,7 +250,6 @@ cask "keybase"
 # 🧮Utility
 cask "appcleaner"
 # cask "hhkb-keymap-tool" # not found
-cask "keepingyouawake"
 cask "the-unarchiver"
 
 # 🌤️Weather
@@ -265,6 +264,7 @@ cask "the-unarchiver"
 
 # Mac App Store
 mas "ADGUARD_FOR_SAFARI", id: 1440147259
+mas "AMPHETAMINE", id: 937984704
 mas "BITWARDEN", id: 1352778147
 mas "GARAGEBAND", id: 682658836
 # mas "HAYAEMON", id: 717639970
