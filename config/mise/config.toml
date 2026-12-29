@@ -38,6 +38,7 @@ tflint = "0.66"
 
 # development
 "~/.cargo/config.toml" = { source = "~/.dotfiles/cargo/config.toml" }
+"~/.claude/CLAUDE.md" = { source = "~/.dotfiles/claude/CLAUDE.md" }
 "~/.config/git/attributes" = { source = "~/.dotfiles/config/git/attributes" }
 "~/.config/git/config" = { source = "~/.dotfiles/config/git/config" }
 "~/.config/git/ignore" = { source = "~/.dotfiles/config/git/ignore" }
