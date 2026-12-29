@@ -52,9 +52,11 @@ brew "ruff"
 brew "shfmt"
 brew "staticcheck"
 brew "tflint"
+brew "ty"
 brew "typos-cli"
 
 # Git
+brew "dvc"
 brew "gh"
 brew "ghq"
 brew "gibo"
@@ -96,8 +98,10 @@ brew "coreutils"
 brew "fdupes"
 brew "gnu-sed"
 brew "gnupg"
+brew "grep"
 brew "jq"
 brew "peco"
+brew "pinentry-mac" # for gpg-agent
 brew "probe-rs"
 brew "ripgrep"
 brew "sd"
@@ -111,6 +115,7 @@ brew "websocat"
 brew "wget"
 
 # Terminal
+brew "herdr"
 brew "tmux"
 brew "tpm"
 
@@ -272,9 +277,11 @@ mas "IMOVIE", id: 408981434
 mas "KEYNOTE", id: 409183694
 mas "LADIOCAST", id: 411213048
 mas "LINE", id: 539883307
+mas "LOGIC_PRO", id: 634148309
 mas "NOSTORE", id: 1666553677
 mas "NUMBERS", id: 409203825
 mas "PAGES", id: 409201541
 mas "SAVE_TO_RAINDROP", id: 1549370672
 mas "SLACK", id: 803453959
 mas "TAILSCALE", id: 1475387142
+mas "XCODE", id: 497799835
