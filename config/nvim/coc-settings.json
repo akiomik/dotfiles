@@ -6,6 +6,5 @@
       "filetypes": ["nix"],
       "rootPatterns":  ["flake.nix"]
     }
-  },
-  "solargraph.shell": "/bin/zsh"
+  }
 }

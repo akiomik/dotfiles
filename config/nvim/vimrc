@@ -145,7 +145,6 @@ call plug#begin('~/.vim/plugged')
   " laungage server protocols support
   Plug 'neoclide/coc.nvim', {'branch': 'release'}
   Plug 'scalameta/coc-metals', {'do': 'yarn install --frozen-lockfile', 'for': 'scala'}
-  Plug 'neoclide/coc-solargraph', {'for': 'ruby'}
   Plug 'neoclide/coc-tsserver'
   Plug 'elixir-lsp/coc-elixir'
   Plug 'fannheyward/coc-biome'
