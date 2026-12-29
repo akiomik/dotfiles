@@ -1,3 +1,7 @@
+tmp_code_*
 .DS_Store
 *.swp
 *.swo
+.agents/
+.claude/
+.playwright-mcp/

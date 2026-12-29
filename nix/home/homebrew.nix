@@ -4,9 +4,12 @@
   enable = true;
 
   taps = [
-    "auth0/auth0-cli" # auth0
-    "homebrew/test-bot" # brew test-bot
-    "kayac/tap" # ecspresso
+    "akiomik/dev"                     # safe-chain
+    "homebrew/test-bot"               # brew test-bot
+    "kayac/tap"                       # ecspresso
+    "atlassian/homebrew-acli"         # acli
+    "messense/macos-cross-toolchains" # aarch64-unknown-linux-gnu
+    "probe-rs/probe-rs"               # probe-rs
   ];
 
   brews = [
@@ -23,23 +26,28 @@
     # Language
     "agda"
     "mise"
+    "odin"
     "rustup"
 
     # Language server
     "elixir-ls"
+    "ruby-lsp"
     "solargraph"
 
     # Package Manager
     "cocoapods"
     "mas"
-    "poetry"
-    "rye"
     "uv"
     "yarn"
 
     # Build Tool
+    "aarch64-unknown-linux-gnu" # bela
     "just"
+    "llvm" # incl. clang-format and clang-tidy
     "make"
+    "meson"
+    "ninja"
+    "rgbds" # disasm for DMG(GB)
     "sccache"
     "wasm-pack"
 
@@ -53,7 +61,6 @@
     "typos-cli"
 
     # Git
-    "aicommits"
     "gh"
     "ghq"
     "gibo"
@@ -67,40 +74,51 @@
     "ecspresso"
 
     # SaaS
-    "auth0"
+    "acli"
 
     # Container
+    "colima"
+    "container"
     "docker"
     "docker-completion"
+    "docker-compose"
 
     # Performance
     "htop"
     "hyperfine"
     "k6"
+    "samply"
 
     # Audio & Video
     "ffmpeg"
     "flac"
+    "yt-dlp"
 
     # Image
     "imagemagick"
 
     # Utility
     "coreutils"
+    "fdupes"
     "gnu-sed"
     "gnupg"
     "jq"
     "peco"
+    "probe-rs"
     "ripgrep"
+    "sd"
+    "tokei"
     "tree"
 
     # Network Tools
     "curl"
+    "iperf3"
     "websocat"
     "wget"
 
     # Terminal
     "tmux"
+    "tpm"
 
     # Database
     "postgresql@15"
@@ -110,6 +128,17 @@
     "starship"
     "zplug"
     "zsh-syntax-highlighting"
+
+    # Security
+    "age"
+    "govulncheck"
+    "safe-chain"
+    "trivy"
+
+    # AI
+    "ollama"
+    "opencode"
+    "rtk"
   ];
 
   casks = [
@@ -127,6 +156,7 @@
     "docker"
     "hex-fiend"
     "intellij-idea-ce"
+    "kiro"
     "leapp"
     "ngrok"
     "proxyman"
@@ -156,9 +186,9 @@
     "affinity-designer"
     "affinity-publisher"
     "figma"
+    "kicad"
 
     # 🚲Health & Fitness
-    "garmin-express"
 
     # 🎈Kids
 
@@ -169,14 +199,16 @@
     # 🩺Medical
 
     # 🎵Music
+    "arturia-software-center"
     "audacity"
     "blackhole-2ch"
     "elektron-overbridge"
     "elektron-transfer"
+    "ik-product-manager"
     "ilok-license-manager"
     "izotope-product-portal"
     "musescore"
-    "spotify"
+    "native-access"
     "sysex-librarian"
 
     # 🧭Navigation
@@ -190,8 +222,13 @@
     "obs"
 
     # 🚀Productivity
+    "bitwarden"
     "chatgpt"
+    "claude"
+    "claude-code"
+    "claude-duet"
     "cloudflare-warp"
+    "codex"
     "deepl"
     "dropbox"
     "firefox"
@@ -200,7 +237,8 @@
     "notion"
     "raycast"
     "rectangle"
-    "todoist"
+    "rustdesk"
+    "synologyassistant"
     "tor-browser"
 
     # 👀Reference
@@ -237,6 +275,7 @@
   # https://github.com/mas-cli/mas
   masApps = {
     ADGUARD_FOR_SAFARI = 1440147259;
+    BITWARDEN = 1352778147;
     GARAGEBAND = 682658836;
     # HAYAEMON = 717639970;
     IMOVIE = 408981434;
@@ -247,7 +286,7 @@
     NUMBERS = 409203825;
     PAGES = 409201541;
     SAVE_TO_RAINDROP = 1549370672;
+    SLACK = 803453959;
     TAILSCALE = 1475387142;
-    WAPPALYZER = 1520333300;
   };
 }

@@ -1,0 +1,6 @@
+[tools]
+java = "temurin-17.0.20+101"
+go = "1.27"
+node = "26"
+python = "3.15"
+sbt = "1.9.0"

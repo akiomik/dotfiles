@@ -18,8 +18,9 @@ se fdm=marker
 se nowrap
 se bsk=/tmp/*,/private/tmp/*
 se clipboard=unnamed
-se ml
-se mls=5
+se noml
+se mls=0
+se mouse=a
 " se ambiwidth=double " hyper上ではsingleのままのほうが問題が少ない
 
 if !has("nvim")
@@ -121,18 +122,19 @@ call plug#begin('~/.vim/plugged')
     \ 'typescript': ['biome', 'prettier'],
     \ 'vue': ['eslint'],
     \ 'ruby': ['rubocop'],
-    \ 'python': ['black', 'isort'],
+    \ 'python': ['ruff', 'ruff_format'],
     \ 'rust': ['rustfmt'],
   \ }
   let g:ale_linters = {
     \ 'javascript': ['biome', 'eslint'],
     \ 'javascriptreact': ['biome', 'eslint'],
+    \ 'json': ['biome'],
     \ 'go': ['gofmt'],
     \ 'scala': ['metals'],
-    \ 'python': ['ruff', 'flake8', 'mypy'],
+    \ 'python': ['ruff', 'uv', 'mypy'],
     \ 'ruby': ['rubocop'],
     \ 'elixir': ['credo', 'dialyxir', 'dogma', 'elixir-ls', 'mix'],
-    \ 'typescript': ['biome', 'eslint', 'tslint', 'tsserver', 'typecheck', 'xo'],
+    \ 'typescript': ['biome', 'eslint', 'tsserver'],
     \ 'rust': ['clippy'],
   \ }
   let g:ale_pattern_options = { '\.sbt$': {'ale_linters': [], 'ale_fixers': []} }
