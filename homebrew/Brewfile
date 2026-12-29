@@ -26,7 +26,6 @@ brew "rustup"
 # Language server
 brew "elixir-ls"
 brew "ruby-lsp"
-brew "solargraph"
 
 # Package Manager
 brew "cocoapods"
@@ -77,7 +76,6 @@ brew "acli"
 brew "colima"
 brew "container"
 brew "docker"
-brew "docker-completion"
 brew "docker-compose"
 
 # Performance
@@ -88,7 +86,6 @@ brew "samply"
 
 # Audio & Video
 brew "ffmpeg"
-brew "flac"
 brew "yt-dlp"
 
 # Image
@@ -147,7 +144,6 @@ brew "rtk"
 
 # 💼Business
 cask "adobe-acrobat-reader"
-cask "slack"
 cask "zoom"
 
 # 🛠️Developer Tools
@@ -223,7 +219,6 @@ cask "fujifilm-x-raw-studio"
 cask "obs"
 
 # 🚀Productivity
-cask "bitwarden"
 cask "chatgpt"
 cask "claude"
 cask "claude-code"
@@ -237,8 +232,6 @@ cask "google-chrome"
 cask "malwarebytes"
 cask "notion"
 cask "raycast"
-cask "rectangle"
-cask "rustdesk"
 cask "synologyassistant"
 cask "tor-browser"
 
