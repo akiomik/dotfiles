@@ -52,3 +52,21 @@ sbt = "1.9.0"
 # these files are rewritten by the applications, so only add missing keys
 "~/.config/gh/config.yml/defaults" = { source = "~/.dotfiles/config/gh/config.yml", merge = "missing", permissions = "0600" }
 "~/.docker/config.json/defaults" = { source = "~/.dotfiles/docker/config.json", merge = "missing", permissions = "0600" }
+
+[settings]
+experimental = true # for skills
+skills.global_dirs = [".claude/skills", ".agents/skills"]
+skills.builtin = false
+
+# NOTE: keep in sync with the versions of gh extensions
+[skills.gh-actions-lock]
+source = "github:github/gh-actions-lock"
+ref = "759f9c2d44e8599fa5b29224e5a30c58b3555211" # v0.4.0
+
+[skills.gh-pr-artifact]
+source = "github:github/gh-pr-artifact"
+ref = "623c37aff99ce6b672a6aae52a7d004f62298146" # v0.5.1
+
+[skills.gh-stack]
+source = "github:github/gh-stack"
+ref = "2a49e6751238633db504655d8a8eba3e433e827d" # v0.3.0
