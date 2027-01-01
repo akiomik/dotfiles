@@ -42,7 +42,7 @@ export LV="-c"
 # LESS_TERMCAP_* can't seems to set in lesskey (and LESSHISTFILE too?)
 # https://unix.stackexchange.com/a/377221
 export PAGER='less'
-export LESSKEY="$HOME/.less/key"
+export LESSKEYIN="$HOME/.less/key"
 export LESSHISTFILE="$HOME/.less/hst"
 export LESS_TERMCAP_mb=$'\e[36m'     # mode blink (cyan)
 export LESS_TERMCAP_md=$'\e[34m'     # mode double-bright (blue)
@@ -83,6 +83,7 @@ alias dstat-disk='dstat -Tcldr'
 alias zshtime='for i in $(seq 1 10); do time zsh -i -c exit; done'
 alias rg='rg --hidden --sort path'
 alias vi='nvim'
+alias vim='nvim'
 alias view='nvim -R'
 alias vimdiff='nvim -d'
 
