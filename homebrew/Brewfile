@@ -40,7 +40,6 @@ brew "qt@5" # for bsnes+
 brew "rgbds" # disasm for DMG(GB)
 brew "sccache"
 brew "wasm-pack"
-brew "yyjson" # for yyjson-zig
 
 # Linter & Formatter
 brew "actionlint"
