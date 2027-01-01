@@ -35,6 +35,7 @@ brew "just"
 brew "llvm" # incl. clang-format and clang-tidy
 brew "meson"
 brew "ninja"
+brew "openssl@3" # for cargo-generate and cargo-instruments
 brew "qt@5" # for bsnes+
 brew "rgbds" # disasm for DMG(GB)
 brew "sccache"
