@@ -22,7 +22,6 @@ url = "https://github.com/agda/agda-stdlib/archive/refs/tags/v{{ version }}.tar.
 "~/.zsh/.zshrc" = { source = "~/.zsh/zshrc", depends = ["~/.zsh/zshrc"] }
 "~/.zsh/.zshrc.linux" = { source = "~/.zsh/zshrc.linux", depends = ["~/.zsh/zshrc.linux"] }
 "~/.zsh/.zshrc.osx" = { source = "~/.zsh/zshrc.osx", depends = ["~/.zsh/zshrc.osx"] }
-"~/.zsh/completion/_hdevtools" = { source = "~/.dotfiles/zsh/completion/_hdevtools" }
 "~/.config/starship.toml" = { source = "~/.dotfiles/config/starship.toml" }
 "~/bin/battery" = { source = "~/.dotfiles/bin/battery" }
 "~/bin/git-sed" = { source = "~/.dotfiles/bin/git-sed" }
@@ -52,10 +51,8 @@ url = "https://github.com/agda/agda-stdlib/archive/refs/tags/v{{ version }}.tar.
 "~/.config/git/ignore" = { source = "~/.dotfiles/config/git/ignore" }
 "~/.config/mise/config.toml" = { source = "~/.dotfiles/config/mise/config.toml" }
 "~/.sbt/plugins/build.sbt" = { source = "~/.dotfiles/sbt/plugins/build.sbt" }
-"~/.stack/config.yaml" = { source = "~/.dotfiles/stack/config.yaml" }
 
 # others
-"~/.config/karabiner/assets/complex_modifications/tex.json" = { source = "~/.dotfiles/config/karabiner/assets/complex_modifications/tex.json" }
 "~/.highlight/filetypes.conf" = { source = "~/.dotfiles/highlight/filetypes.conf" }
 "~/.less/key" = { source = "~/.dotfiles/less/key" }
 "~/.peco/config.json" = { source = "~/.dotfiles/peco/config.json" }
