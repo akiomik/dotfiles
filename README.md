@@ -61,4 +61,3 @@ To manage a new file, add it to this repository and declare it in `[dotfiles]` o
 - `~/.config/gh/config.yml` and `~/.docker/config.json` are rewritten by the applications, so mise only adds missing keys to them.
 - Machine-specific zsh settings go to `~/.zsh/zshrc.local` (linked from `~/.zsh/.zshrc.local`), which is not managed here.
 - Agent skills are declared in `[skills]` of the mise config. To update one, change its `ref` to the same version as the gh extension, then run `mise install` and `mise skills sync --global`.
-- `bin/less-highlight` requires `highlight`, which is not in the Brewfile.
