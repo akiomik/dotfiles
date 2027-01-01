@@ -1,6 +1,5 @@
 # Taps
 tap "kayac/tap" # ecspresso
-tap "atlassian/acli" # acli
 tap "messense/macos-cross-toolchains" # aarch64-unknown-linux-gnu
 tap "probe-rs/probe-rs" # probe-rs
 
@@ -64,9 +63,6 @@ brew "git-lfs"
 # AWS
 brew "awscli"
 brew "ecspresso"
-
-# SaaS
-brew "acli"
 
 # Container
 brew "colima"
