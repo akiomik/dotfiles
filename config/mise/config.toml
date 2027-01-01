@@ -5,6 +5,12 @@ node = "26"
 python = "3.15"
 sbt = "1.9.0"
 tflint = "0.66"
+"github:agda/agda" = "2.9.0"
+
+# NOTE: keep in sync with the version of agda, and referenced from config/agda/libraries
+[tools."http:agda-stdlib"]
+version = "2.4.1"
+url = "https://github.com/agda/agda-stdlib/archive/refs/tags/v{{ version }}.tar.gz"
 
 # NOTE: run `mise dot status` to check and `mise dot apply` to deploy
 [dotfiles]
@@ -39,6 +45,8 @@ tflint = "0.66"
 # development
 "~/.cargo/config.toml" = { source = "~/.dotfiles/cargo/config.toml" }
 "~/.claude/CLAUDE.md" = { source = "~/.dotfiles/claude/CLAUDE.md" }
+"~/.config/agda/defaults" = { source = "~/.dotfiles/config/agda/defaults" }
+"~/.config/agda/libraries" = { source = "~/.dotfiles/config/agda/libraries" }
 "~/.config/git/attributes" = { source = "~/.dotfiles/config/git/attributes" }
 "~/.config/git/config" = { source = "~/.dotfiles/config/git/config" }
 "~/.config/git/ignore" = { source = "~/.dotfiles/config/git/ignore" }

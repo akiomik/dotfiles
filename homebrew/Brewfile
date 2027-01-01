@@ -15,7 +15,6 @@ brew "emacs" # for agda
 brew "neovim"
 
 # Language
-brew "agda"
 brew "mise"
 brew "odin"
 brew "rustup"
