@@ -63,6 +63,7 @@ url = "https://github.com/agda/agda-stdlib/archive/refs/tags/v{{ version }}.tar.
 
 [settings]
 experimental = true # for skills
+idiomatic_version_file_enable_tools = ["zig"]
 skills.global_dirs = [".claude/skills", ".agents/skills"]
 skills.builtin = false
 
