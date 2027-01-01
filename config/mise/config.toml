@@ -2,6 +2,7 @@
 java = "temurin-17.0.21.1+2"
 go = "1.27"
 node = "26"
+odin = "dev-2026-12a"
 python = "3.15"
 sbt = "1.9.0"
 tflint = "0.66"
