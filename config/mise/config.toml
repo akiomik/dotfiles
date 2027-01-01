@@ -53,7 +53,6 @@ url = "https://github.com/agda/agda-stdlib/archive/refs/tags/v{{ version }}.tar.
 "~/.sbt/plugins/build.sbt" = { source = "~/.dotfiles/sbt/plugins/build.sbt" }
 
 # others
-"~/.highlight/filetypes.conf" = { source = "~/.dotfiles/highlight/filetypes.conf" }
 "~/.less/key" = { source = "~/.dotfiles/less/key" }
 "~/.peco/config.json" = { source = "~/.dotfiles/peco/config.json" }
 

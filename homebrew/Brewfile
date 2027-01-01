@@ -109,6 +109,7 @@ brew "wget"
 
 # Terminal
 brew "herdr"
+brew "highlight" # for less-highlight and HIGHLIGHT_TSUMUGI
 brew "tmux"
 brew "tpm"
 
