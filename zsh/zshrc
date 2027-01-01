@@ -23,7 +23,6 @@ typeset -xU path fpath
 path=( \
   $HOME/bin(N-/) \
   $HOME/.local/bin(N-/) \
-  $HOME/.nodebrew/current/bin(N-/) \
   /usr/local/bin(N-/) \
   $path \
 )
