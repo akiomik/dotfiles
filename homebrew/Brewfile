@@ -16,7 +16,6 @@ brew "neovim"
 
 # Language
 brew "mise"
-brew "odin"
 brew "rustup"
 
 # Language server
