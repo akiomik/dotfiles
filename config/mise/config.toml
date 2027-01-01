@@ -31,6 +31,7 @@ url = "https://github.com/agda/agda-stdlib/archive/refs/tags/v{{ version }}.tar.
 # terminal
 "~/.config/alacritty/alacritty.yml" = { source = "~/.dotfiles/config/alacritty/alacritty.yml" }
 "~/.config/ghostty/config" = { source = "~/.dotfiles/config/ghostty/config" }
+"~/.config/herdr/config.toml" = { source = "~/.dotfiles/config/herdr/config.toml" }
 "~/.screenrc" = { source = "~/.dotfiles/screenrc" }
 "~/.tmux.conf" = { source = "~/.dotfiles/tmux.conf" }
 
@@ -57,6 +58,7 @@ url = "https://github.com/agda/agda-stdlib/archive/refs/tags/v{{ version }}.tar.
 # others
 "~/.config/karabiner/assets/complex_modifications/tex.json" = { source = "~/.dotfiles/config/karabiner/assets/complex_modifications/tex.json" }
 "~/.highlight/filetypes.conf" = { source = "~/.dotfiles/highlight/filetypes.conf" }
+"~/.less/key" = { source = "~/.dotfiles/less/key" }
 "~/.peco/config.json" = { source = "~/.dotfiles/peco/config.json" }
 
 # these files are rewritten by the applications, so only add missing keys
