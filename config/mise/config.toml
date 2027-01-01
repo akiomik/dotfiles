@@ -29,7 +29,6 @@ url = "https://github.com/agda/agda-stdlib/archive/refs/tags/v{{ version }}.tar.
 "~/bin/less-highlight" = { source = "~/.dotfiles/bin/less-highlight" }
 
 # terminal
-"~/.config/alacritty/alacritty.yml" = { source = "~/.dotfiles/config/alacritty/alacritty.yml" }
 "~/.config/ghostty/config" = { source = "~/.dotfiles/config/ghostty/config" }
 "~/.config/herdr/config.toml" = { source = "~/.dotfiles/config/herdr/config.toml" }
 "~/.screenrc" = { source = "~/.dotfiles/screenrc" }
