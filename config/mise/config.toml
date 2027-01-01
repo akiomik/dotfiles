@@ -61,6 +61,99 @@ url = "https://github.com/agda/agda-stdlib/archive/refs/tags/v{{ version }}.tar.
 "~/.config/gh/config.yml/defaults" = { source = "~/.dotfiles/config/gh/config.yml", merge = "missing", permissions = "0600" }
 "~/.docker/config.json/defaults" = { source = "~/.dotfiles/docker/config.json", merge = "missing", permissions = "0600" }
 
+# NOTE: run `mise run defaults:diff` before `mise bootstrap macos defaults apply`, which overwrites the current values
+[bootstrap.settings.macos.dock]
+largesize = 87
+magnification = true
+mru_spaces = false
+show_recents = false
+tilesize = 66
+
+[bootstrap.settings.macos.finder]
+preferred_view_style = "list"
+show_pathbar = true
+show_status_bar = true
+
+[bootstrap.settings.macos.keyboard]
+automatic_capitalization = false
+fn_state = true
+initial_key_repeat = 35
+press_and_hold = false
+
+[bootstrap.settings.macos.trackpad]
+tap_to_click = true
+
+[bootstrap.settings.macos.defaults.NSGlobalDomain]
+AppleInterfaceStyle = "Dark"
+AppleKeyboardUIMode = 1
+AppleShowAllExtensions = true
+NSAutomaticDashSubstitutionEnabled = false
+NSAutomaticPeriodSubstitutionEnabled = false
+NSAutomaticQuoteSubstitutionEnabled = false
+"com.apple.trackpad.forceClick" = false
+"com.apple.trackpad.scaling" = 2.0
+
+[bootstrap.settings.macos.defaults."com.apple.HIToolbox"]
+AppleFnUsageType = 0 # do nothing with the fn key
+
+[bootstrap.settings.macos.defaults."com.apple.WindowManager"]
+EnableTiledWindowMargins = false
+
+[bootstrap.settings.macos.defaults."com.apple.dock"]
+wvous-br-corner = 1 # disable the hot corner
+
+[bootstrap.settings.macos.defaults."com.apple.finder"]
+NewWindowTarget = "PfDe" # desktop
+ShowExternalHardDrivesOnDesktop = false
+ShowHardDrivesOnDesktop = false
+ShowRemovableMediaOnDesktop = false
+
+[bootstrap.settings.macos.defaults."com.apple.inputmethod.Kotoeri"]
+JIMPrefFullWidthNumeralCharactersKey = false
+JIMPrefLiveConversionKey = false
+JIMPrefWindowsModeKey = true
+
+[bootstrap.settings.macos.defaults."com.apple.menuextra.clock"]
+ShowDate = 0
+ShowDayOfWeek = false
+
+[bootstrap.settings.macos.defaults."com.apple.spaces"]
+spans-displays = false
+
+# tap to click
+[[bootstrap.settings.macos.defaults_entries]]
+domain = "NSGlobalDomain"
+key = "com.apple.mouse.tapBehavior"
+host = "current"
+value = 1
+
+# disable the shortcut of spotlight
+[[bootstrap.settings.macos.defaults_entries]]
+domain = "com.apple.symbolichotkeys"
+key = "AppleSymbolicHotKeys"
+path = ["64", "enabled"]
+value = false
+
+# disable the shortcut of finder search
+[[bootstrap.settings.macos.defaults_entries]]
+domain = "com.apple.symbolichotkeys"
+key = "AppleSymbolicHotKeys"
+path = ["65", "enabled"]
+value = false
+
+[tasks."defaults:diff"]
+description = "Show macOS defaults which differ from the mise config"
+dir = "{{ env.HOME }}"
+quiet = true
+run = '''
+if out=$(mise bootstrap macos defaults status --missing); then
+  echo "no differences"
+else
+  echo "$out" | grep -vE ' set *$'
+  exit 1
+fi
+'''
+
 [settings]
 experimental = true # for skills
 idiomatic_version_file_enable_tools = ["zig"]
