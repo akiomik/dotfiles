@@ -77,7 +77,7 @@ brew "samply"
 
 # Audio & Video
 brew "ffmpeg"
-brew "qjackctl"
+brew "qjackctl" # for oxtt
 brew "yt-dlp"
 
 # Image
