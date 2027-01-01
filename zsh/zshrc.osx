@@ -103,4 +103,7 @@ setopt COMBINING_CHARS
 
 # enable zsh syntac highlighting
 load-if-exists $BREW_PREFIX/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+
+# enable mise
+eval "$(mise activate zsh)"
 # }}}
