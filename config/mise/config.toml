@@ -159,7 +159,7 @@ fi
 
 [settings]
 experimental = true # for skills
-idiomatic_version_file_enable_tools = ["zig"]
+idiomatic_version_file_enable_tools = ["odin", "zig"]
 skills.global_dirs = [".claude/skills", ".agents/skills"]
 skills.builtin = false
 
