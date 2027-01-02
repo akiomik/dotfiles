@@ -1,3 +1,5 @@
+#:schema https://mise.jdx.dev/schema/mise.json
+
 [tools]
 java = "temurin-17.0.21.1+2"
 go = "1.27"

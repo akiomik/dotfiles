@@ -1,0 +1,32 @@
+name: lint
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  mise_config:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      # Dependabot does not see this: bump the version and the hash together by hand.
+      - name: Install tombi
+        env:
+          TOMBI_VERSION: 1.12.5
+          TOMBI_SHA256: 231620e05e1fb5a7b44af9323098df4cf299b6ac427c965925613c55e22ee5f2
+        run: |
+          name="tombi-cli-${TOMBI_VERSION}-x86_64-unknown-linux-musl"
+          curl -sSfL -o "$RUNNER_TEMP/tombi.tar.gz" "https://github.com/tombi-toml/tombi/releases/download/v${TOMBI_VERSION}/${name}.tar.gz"
+          echo "${TOMBI_SHA256}  $RUNNER_TEMP/tombi.tar.gz" | sha256sum --check --strict
+          tar -xzf "$RUNNER_TEMP/tombi.tar.gz" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/$name" >> "$GITHUB_PATH"
+      # Without --error-on-warnings, this passes even if the schema cannot be fetched.
+      - name: Validate the mise config
+        run: tombi lint --error-on-warnings config/mise/config.toml
