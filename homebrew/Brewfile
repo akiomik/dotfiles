@@ -46,7 +46,7 @@ brew "biome"
 brew "ruff"
 brew "shfmt"
 brew "staticcheck"
-brew "taplo"
+brew "tombi"
 brew "ty"
 brew "typos-cli"
 
