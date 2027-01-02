@@ -63,11 +63,9 @@ url = "https://github.com/agda/agda-stdlib/archive/refs/tags/v{{ version }}.tar.
 
 # NOTE: run `mise run defaults:diff` before `mise bootstrap macos defaults apply`, which overwrites the current values
 [bootstrap.settings.macos.dock]
-largesize = 87
 magnification = true
 mru_spaces = false
 show_recents = false
-tilesize = 66
 
 [bootstrap.settings.macos.finder]
 preferred_view_style = "list"
@@ -100,6 +98,9 @@ AppleFnUsageType = 0 # do nothing with the fn key
 EnableTiledWindowMargins = false
 
 [bootstrap.settings.macos.defaults."com.apple.dock"]
+# NOTE: dock rewrites the sizes as floats, but the named settings only accept integers
+largesize = 87.0
+tilesize = 66.0
 wvous-br-corner = 1 # disable the hot corner
 
 [bootstrap.settings.macos.defaults."com.apple.finder"]
