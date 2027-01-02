@@ -5,6 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/lint.yml':
         - 'actions/checkout@v7.0.1'
+        - 'taiki-e/install-action@v2.91.9'
     '.github/workflows/verify-lockfile.yml':
         - 'actions/checkout@v7.0.1'
 dependencies:
@@ -13,3 +14,8 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
+    'taiki-e/install-action@v2.91.9':
+        ref: 'v2.91.9'
+        commit: 'sha1-22bcfa50df7492e061fabef284e558f934ac863e'
+        owner_id: 43724913
+        repo_id: 442947557
